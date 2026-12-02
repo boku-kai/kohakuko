@@ -1,0 +1,157 @@
+{
+ "id": "w243",
+ "repo": "kohakuko",
+ "repository": "https://github.com/boku-kai/kohakuko",
+ "title": "古柏行",
+ "writer": "董其昌",
+ "script": "行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/852346",
+   "title": "古栢行",
+   "year": 1884,
+   "source": "https://dl.ndl.go.jp/pid/852346",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852346/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852346/images/001.jpg",
+     "thumb": "ndl/852346/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852346/R0000001",
+     "width": 3075,
+     "height": 3249,
+     "rect": [
+      191,
+      129,
+      2706,
+      3035
+     ]
+    },
+    {
+     "file": "ndl/852346/images/002.jpg",
+     "thumb": "ndl/852346/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852346/R0000002",
+     "width": 3075,
+     "height": 3249,
+     "rect": [
+      191,
+      108,
+      2688,
+      3032
+     ]
+    },
+    {
+     "file": "ndl/852346/images/003.jpg",
+     "thumb": "ndl/852346/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852346/R0000003",
+     "width": 3075,
+     "height": 3249,
+     "rect": [
+      206,
+      108,
+      2746,
+      3035
+     ]
+    },
+    {
+     "file": "ndl/852346/images/004.jpg",
+     "thumb": "ndl/852346/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852346/R0000004",
+     "width": 3075,
+     "height": 3249,
+     "rect": [
+      178,
+      111,
+      2697,
+      3032
+     ]
+    },
+    {
+     "file": "ndl/852346/images/005.jpg",
+     "thumb": "ndl/852346/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852346/R0000005",
+     "width": 3075,
+     "height": 3249,
+     "rect": [
+      203,
+      129,
+      2675,
+      3035
+     ]
+    },
+    {
+     "file": "ndl/852346/images/006.jpg",
+     "thumb": "ndl/852346/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852346/R0000006",
+     "width": 3075,
+     "height": 3249,
+     "rect": [
+      191,
+      89,
+      2740,
+      3038
+     ]
+    },
+    {
+     "file": "ndl/852346/images/007.jpg",
+     "thumb": "ndl/852346/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/852346/R0000007",
+     "width": 3075,
+     "height": 3249,
+     "rect": [
+      194,
+      123,
+      2700,
+      3038
+     ]
+    },
+    {
+     "file": "ndl/852346/images/008.jpg",
+     "thumb": "ndl/852346/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/852346/R0000008",
+     "width": 3075,
+     "height": 3249,
+     "rect": [
+      197,
+      92,
+      2678,
+      3038
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 143,
+  "books": [
+   {
+    "book": "古柏行 (1884 年の複製)",
+    "year": "1884",
+    "source": "https://dl.ndl.go.jp/pid/852346",
+    "holder": "国立国会図書館",
+    "count": 143,
+    "scripts": {
+     "行書": 143
+    }
+   }
+  ]
+ }
+}
